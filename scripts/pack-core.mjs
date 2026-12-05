@@ -22,6 +22,7 @@ cpSync(join(core, "README.md"), join(out, "README.md"));
 cpSync(join(root, "LICENSE"), join(out, "LICENSE"));
 
 const pkg = JSON.parse(readFileSync(join(core, "package.json"), "utf8"));
+pkg.name = "@phoenix2203/acan-core"; // npm name (the workspace keeps @acan/core)
 delete pkg.private;
 delete pkg.scripts;
 pkg.main = "./dist/index.js";

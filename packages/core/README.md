@@ -1,4 +1,4 @@
-# @acan/core
+# @phoenix2203/acan-core
 
 Spending authority for AI agents on Stellar: the core library behind
 [ACAN](https://github.com/phoenix-2203/acan).
@@ -14,7 +14,7 @@ merchant side.
 ## Install
 
 ```sh
-npm install @acan/core
+npm install @phoenix2203/acan-core
 ```
 
 Requires Node 22+ and ESM.
@@ -31,7 +31,7 @@ Requires Node 22+ and ESM.
 | Provenance (`provenance/*`) | Labeled plans, signed requests, the no-AI co-signer, sub-mandates, explainable receipts |
 | `checkReceiptOffline`, `checkPaymentOnChain` | Verify an agent's signed receipt offline and against the chain |
 
-A browser-safe subset (no `node:fs`, no x402 server code) is at `@acan/core/browser`.
+A browser-safe subset (no `node:fs`, no x402 server code) is at `@phoenix2203/acan-core/browser`.
 
 Full docs, a live demo and runnable examples are in the
 [main repository](https://github.com/phoenix-2203/acan).
