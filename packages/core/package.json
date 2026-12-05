@@ -1,6 +1,7 @@
 {
   "name": "@acan/core",
   "version": "0.1.0",
+  "description": "Spending authority for AI agents on Stellar: smart-account agent signer, x402 client scheme and facilitator, provenance co-signer",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -17,5 +18,26 @@
     "@x402/fetch": "2.28.0",
     "@x402/stellar": "2.28.0",
     "express": "^5.2.1"
+  },
+  "keywords": [
+    "stellar",
+    "soroban",
+    "x402",
+    "ai-agents",
+    "smart-account",
+    "passkey",
+    "payments"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phoenix-2203/acan.git",
+    "directory": "packages/core"
+  },
+  "homepage": "https://github.com/phoenix-2203/acan#readme",
+  "bugs": {
+    "url": "https://github.com/phoenix-2203/acan/issues"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }

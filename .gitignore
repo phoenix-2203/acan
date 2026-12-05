@@ -19,3 +19,7 @@ video/recordings/
 video/frames/
 video/renders/
 video/renderer/node_modules/
+
+# npm package build output
+packages/core/dist/
+packages/core/.publish/

@@ -46,7 +46,8 @@
     "ct:build": "cd vendor/ctd-demo && pnpm install && pnpm build:sdk",
     "test:contracts": "cd contracts && cargo test",
     "test:research": "node --import tsx --test research/prototype/test/*.test.ts && cd research/prototype/soroban && cargo test",
-    "research:demo": "tsx research/prototype/scripts/demo.ts"
+    "research:demo": "tsx research/prototype/scripts/demo.ts",
+    "core:pack": "node scripts/pack-core.mjs"
   },
   "overrides": {
     "@stellar/stellar-sdk": "16.3.1"
